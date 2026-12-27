@@ -67,6 +67,7 @@ Treat these as lead sources, not proof of legitimacy. Gold badges and "Verified"
 This is the spine of supplier verification. If the legal entity is wrong, everything else is theater.
 
 - [National Enterprise Credit Information Publicity System (GSXT)](https://www.gsxt.gov.cn) — Official Chinese business registry. Check license status, business scope, shareholders, and annual reports. Source of truth other apps scrape from.
+- [uscc-check](https://github.com/okico2018-ops/uscc-check) - Validate the format and checksum of a Chinese Unified Social Credit Code (GB 32100-2015). Format only, not a registry lookup. Online demo available.
 - [Tianyancha](https://www.tianyancha.com) — Commercial aggregator of Chinese company data; equity charts make shell companies and related entities easier to spot. Mostly Chinese UI.
 - [Qichacha](https://www.qcc.com) — Peer to Tianyancha; cross-check when one database is incomplete or slower to update. Mostly Chinese UI.
 - [Dun & Bradstreet (D&B)](https://www.dnb.com) — International credit reports and D-U-N-S numbers; what many HQ risk teams require for approved-vendor lists. Paid, slower, globally recognized.

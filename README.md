@@ -124,6 +124,7 @@ Sample quality is a sales tool. Bulk quality is what you get paid on. Lock a gol
 - [Bureau Veritas consumer products](https://group.bureauveritas.com/industries/consumer-products-retail) — Lab testing plus inspection when retail or regulated markets are involved.
 - [Intertek quality assurance](https://www.intertek.com/quality-assurance/) — Inspection and testing programs tied to retailer programs and safety standards.
 - [QIMA AQL guide and calculator](https://www.qima.com/aql-acceptable-quality-limit) — Explains the ISO 2859-based sampling your inspector will use, so "AQL 2.5" means the same thing to both sides.
+- [Guangdong Local Supply](https://supply.guangdonglocal.com/) — Guangzhou sourcing and fulfillment team that runs pre-shipment QC and supplier follow-ups for overseas buyers; useful when you want a local eyes-on check before dispatch.
 
 Practical rule: approve a sealed golden sample in writing, put critical dimensions and materials on the PO, and never skip pre-shipment on the first two bulk orders.
 
